@@ -1,0 +1,46 @@
+name: Check global IPTV streams
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Only check first N streams (0 = all)"
+        default: "0"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iptv-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run connectivity check
+        run: |
+          python3 src/check_iptv.py \
+            --concurrency 48 \
+            --per-host 3 \
+            --timeout 8 \
+            --limit "${{ inputs.limit || '0' }}"
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "chore: update checked playlists ($(date -u +%F))"
+            git push
+          fi
