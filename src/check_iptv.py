@@ -19,7 +19,7 @@ import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from dataclasses import asdict, dataclass, field
+from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -353,8 +353,10 @@ def main() -> int:
     epg_url = config.get("epg_url", "")
     write_m3u(out / "online.m3u", online, epg_url)
     write_m3u(out / "best.m3u", best, epg_url)
-    report = {"summary": summary,
-              "channels": [asdict(c) for c in channels]}
+    # Summary only: per-channel latency/score change every run, so committing
+    # all ~13k channel records twice a day bloats git history fast. The
+    # working streams themselves are already in online.m3u / best.m3u.
+    report = {"summary": summary}
     (out / "report.json").write_text(
         json.dumps(report, ensure_ascii=False), encoding="utf-8")
     write_index(out / "index.html", summary)

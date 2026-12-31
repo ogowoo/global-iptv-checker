@@ -13,7 +13,7 @@
   `https://raw.githubusercontent.com/<owner>/global-iptv-checker/main/output/best.m3u`
 - 完整版（所有测通的源，含备用线路）：
   `https://raw.githubusercontent.com/<owner>/global-iptv-checker/main/output/online.m3u`
-- 检测报告：`output/report.json`（每条源的状态、延迟、速度、分辨率、评分）
+- 检测报告：`output/report.json`（汇总：总数、测通数、按状态/来源统计；逐条记录不入库，避免 git 历史膨胀）
 
 在 VesperTV / Kodi / IPTVnator 等播放器里添加 M3U 链接，设置每 12–24 小时自动更新。
 
