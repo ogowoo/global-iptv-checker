@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="MasPerfil.ar" tvg-logo="https://i.imgur.com/3wZdPwN.png" group-title="AR",+Perfil
+https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
+#EXTINF:-1 tvg-id="NETTV.ar" tvg-logo="https://i.imgur.com/EWmshtx.png" group-title="AR",Net TV
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8

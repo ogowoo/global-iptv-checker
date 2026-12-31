@@ -1,0 +1,2842 @@
+{
+ "countries": [
+  {
+   "code": "ad",
+   "count": 1,
+   "path": "by-country/ad.m3u",
+   "categories": {
+    "general": 1
+   }
+  },
+  {
+   "code": "ae",
+   "count": 46,
+   "path": "by-country/ae.m3u",
+   "categories": {
+    "animation": 2,
+    "business": 2,
+    "documentary": 1,
+    "entertainment": 5,
+    "family": 1,
+    "general": 6,
+    "kids": 6,
+    "movies": 3,
+    "music": 3,
+    "news": 8,
+    "religious": 8,
+    "series": 1,
+    "undefined": 3,
+    "united-arab-emirates": 1
+   }
+  },
+  {
+   "code": "af",
+   "count": 6,
+   "path": "by-country/af.m3u",
+   "categories": {
+    "general": 2,
+    "music": 1,
+    "religious": 1,
+    "undefined": 2
+   }
+  },
+  {
+   "code": "ag",
+   "count": 1,
+   "path": "by-country/ag.m3u",
+   "categories": {
+    "general": 1
+   }
+  },
+  {
+   "code": "al",
+   "count": 14,
+   "path": "by-country/al.m3u",
+   "categories": {
+    "albania": 3,
+    "general": 4,
+    "music": 1,
+    "news": 6
+   }
+  },
+  {
+   "code": "am",
+   "count": 5,
+   "path": "by-country/am.m3u",
+   "categories": {
+    "general": 4,
+    "news": 1
+   }
+  },
+  {
+   "code": "ao",
+   "count": 3,
+   "path": "by-country/ao.m3u",
+   "categories": {
+    "general": 1,
+    "music": 1,
+    "religious": 1
+   }
+  },
+  {
+   "code": "ar",
+   "count": 139,
+   "path": "by-country/ar.m3u",
+   "categories": {
+    "animation": 8,
+    "argentina": 2,
+    "auto": 1,
+    "classic": 2,
+    "cooking": 2,
+    "culture": 2,
+    "documentary": 1,
+    "education": 1,
+    "entertainment": 9,
+    "general": 40,
+    "kids": 7,
+    "movies": 7,
+    "music": 9,
+    "news": 12,
+    "outdoor": 2,
+    "religious": 4,
+    "series": 1,
+    "sports": 4,
+    "undefined": 46,
+    "weather": 1
+   }
+  },
+  {
+   "code": "at",
+   "count": 29,
+   "path": "by-country/at.m3u",
+   "categories": {
+    "austria": 1,
+    "culture": 1,
+    "general": 6,
+    "music": 3,
+    "outdoor": 10,
+    "religious": 2,
+    "sports": 8,
+    "travel": 1,
+    "undefined": 4
+   }
+  },
+  {
+   "code": "au",
+   "count": 39,
+   "path": "by-country/au.m3u",
+   "categories": {
+    "australia": 7,
+    "education": 1,
+    "entertainment": 1,
+    "general": 10,
+    "kids": 4,
+    "music": 3,
+    "news": 8,
+    "religious": 3,
+    "sports": 3,
+    "weather": 2
+   }
+  },
+  {
+   "code": "aw",
+   "count": 6,
+   "path": "by-country/aw.m3u",
+   "categories": {
+    "music": 5,
+    "travel": 1
+   }
+  },
+  {
+   "code": "az",
+   "count": 9,
+   "path": "by-country/az.m3u",
+   "categories": {
+    "entertainment": 1,
+    "general": 6,
+    "news": 2
+   }
+  },
+  {
+   "code": "ba",
+   "count": 6,
+   "path": "by-country/ba.m3u",
+   "categories": {
+    "bosnia-and-herzegovina": 2,
+    "news": 1,
+    "undefined": 3
+   }
+  },
+  {
+   "code": "bb",
+   "count": 1,
+   "path": "by-country/bb.m3u",
+   "categories": {
+    "general": 1
+   }
+  },
+  {
+   "code": "bd",
+   "count": 9,
+   "path": "by-country/bd.m3u",
+   "categories": {
+    "documentary": 1,
+    "entertainment": 1,
+    "general": 2,
+    "movies": 1,
+    "news": 2,
+    "relax": 1,
+    "religious": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "be",
+   "count": 19,
+   "path": "by-country/be.m3u",
+   "categories": {
+    "belgium": 1,
+    "culture": 1,
+    "entertainment": 1,
+    "general": 6,
+    "legislative": 2,
+    "music": 3,
+    "news": 1,
+    "undefined": 4
+   }
+  },
+  {
+   "code": "bf",
+   "count": 3,
+   "path": "by-country/bf.m3u",
+   "categories": {
+    "culture": 1,
+    "news": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "bg",
+   "count": 65,
+   "path": "by-country/bg.m3u",
+   "categories": {
+    "business": 1,
+    "classic": 1,
+    "comedy": 1,
+    "culture": 1,
+    "documentary": 8,
+    "entertainment": 2,
+    "family": 1,
+    "general": 8,
+    "kids": 4,
+    "lifestyle": 2,
+    "movies": 9,
+    "music": 8,
+    "news": 3,
+    "outdoor": 1,
+    "religious": 3,
+    "series": 2,
+    "sports": 5,
+    "travel": 1,
+    "undefined": 4
+   }
+  },
+  {
+   "code": "bh",
+   "count": 5,
+   "path": "by-country/bh.m3u",
+   "categories": {
+    "general": 2,
+    "religious": 1,
+    "sports": 2
+   }
+  },
+  {
+   "code": "bi",
+   "count": 2,
+   "path": "by-country/bi.m3u",
+   "categories": {
+    "entertainment": 1,
+    "general": 1
+   }
+  },
+  {
+   "code": "bj",
+   "count": 6,
+   "path": "by-country/bj.m3u",
+   "categories": {
+    "business": 1,
+    "general": 4,
+    "news": 1
+   }
+  },
+  {
+   "code": "bo",
+   "count": 55,
+   "path": "by-country/bo.m3u",
+   "categories": {
+    "business": 1,
+    "culture": 1,
+    "documentary": 1,
+    "education": 3,
+    "entertainment": 2,
+    "general": 31,
+    "music": 2,
+    "news": 2,
+    "religious": 3,
+    "science": 1,
+    "shop": 1,
+    "sports": 2,
+    "travel": 1,
+    "undefined": 10
+   }
+  },
+  {
+   "code": "bq",
+   "count": 4,
+   "path": "by-country/bq.m3u",
+   "categories": {
+    "culture": 1,
+    "general": 2,
+    "music": 1
+   }
+  },
+  {
+   "code": "br",
+   "count": 142,
+   "path": "by-country/br.m3u",
+   "categories": {
+    "brazil": 4,
+    "comedy": 1,
+    "culture": 6,
+    "education": 8,
+    "entertainment": 15,
+    "general": 48,
+    "kids": 2,
+    "movies": 10,
+    "music": 3,
+    "news": 13,
+    "outdoor": 3,
+    "public": 1,
+    "religious": 15,
+    "series": 2,
+    "shop": 1,
+    "sports": 1,
+    "travel": 1,
+    "undefined": 22
+   }
+  },
+  {
+   "code": "bs",
+   "count": 3,
+   "path": "by-country/bs.m3u",
+   "categories": {
+    "entertainment": 1,
+    "general": 1,
+    "news": 1
+   }
+  },
+  {
+   "code": "by",
+   "count": 11,
+   "path": "by-country/by.m3u",
+   "categories": {
+    "belarus": 1,
+    "general": 5,
+    "music": 2,
+    "news": 1,
+    "sports": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "bz",
+   "count": 1,
+   "path": "by-country/bz.m3u",
+   "categories": {
+    "religious": 1
+   }
+  },
+  {
+   "code": "ca",
+   "count": 106,
+   "path": "by-country/ca.m3u",
+   "categories": {
+    "cooking": 1,
+    "culture": 8,
+    "documentary": 8,
+    "education": 2,
+    "entertainment": 4,
+    "general": 14,
+    "kids": 2,
+    "legislative": 1,
+    "music": 32,
+    "news": 9,
+    "outdoor": 1,
+    "relax": 1,
+    "religious": 11,
+    "series": 1,
+    "shop": 1,
+    "sports": 3,
+    "undefined": 9
+   }
+  },
+  {
+   "code": "cd",
+   "count": 4,
+   "path": "by-country/cd.m3u",
+   "categories": {
+    "documentary": 1,
+    "entertainment": 1,
+    "general": 1,
+    "news": 1
+   }
+  },
+  {
+   "code": "cg",
+   "count": 1,
+   "path": "by-country/cg.m3u",
+   "categories": {
+    "religious": 1
+   }
+  },
+  {
+   "code": "ch",
+   "count": 25,
+   "path": "by-country/ch.m3u",
+   "categories": {
+    "auto": 1,
+    "documentary": 2,
+    "entertainment": 5,
+    "general": 2,
+    "movies": 1,
+    "music": 1,
+    "outdoor": 1,
+    "religious": 4,
+    "switzerland": 2,
+    "undefined": 6,
+    "weather": 1
+   }
+  },
+  {
+   "code": "ci",
+   "count": 5,
+   "path": "by-country/ci.m3u",
+   "categories": {
+    "culture": 1,
+    "music": 1,
+    "religious": 3
+   }
+  },
+  {
+   "code": "cl",
+   "count": 164,
+   "path": "by-country/cl.m3u",
+   "categories": {
+    "animation": 2,
+    "business": 1,
+    "chile": 5,
+    "classic": 1,
+    "culture": 5,
+    "education": 3,
+    "entertainment": 10,
+    "general": 57,
+    "kids": 2,
+    "lifestyle": 1,
+    "movies": 1,
+    "music": 22,
+    "news": 8,
+    "religious": 9,
+    "series": 2,
+    "sports": 4,
+    "travel": 2,
+    "undefined": 32
+   }
+  },
+  {
+   "code": "cm",
+   "count": 8,
+   "path": "by-country/cm.m3u",
+   "categories": {
+    "culture": 1,
+    "entertainment": 1,
+    "movies": 1,
+    "music": 1,
+    "news": 3,
+    "sports": 1
+   }
+  },
+  {
+   "code": "cn",
+   "count": 87,
+   "path": "by-country/cn.m3u",
+   "categories": {
+    "business": 2,
+    "china": 5,
+    "classic": 1,
+    "culture": 7,
+    "documentary": 7,
+    "education": 4,
+    "entertainment": 2,
+    "general": 19,
+    "kids": 2,
+    "legislative": 1,
+    "lifestyle": 5,
+    "movies": 4,
+    "music": 3,
+    "news": 14,
+    "outdoor": 1,
+    "religious": 1,
+    "sports": 3,
+    "travel": 2,
+    "undefined": 11
+   }
+  },
+  {
+   "code": "co",
+   "count": 101,
+   "path": "by-country/co.m3u",
+   "categories": {
+    "classic": 1,
+    "culture": 3,
+    "education": 2,
+    "entertainment": 9,
+    "family": 1,
+    "general": 48,
+    "legislative": 1,
+    "movies": 4,
+    "music": 15,
+    "news": 5,
+    "outdoor": 3,
+    "religious": 12,
+    "sports": 2
+   }
+  },
+  {
+   "code": "cr",
+   "count": 52,
+   "path": "by-country/cr.m3u",
+   "categories": {
+    "animation": 1,
+    "costa-rica": 1,
+    "culture": 1,
+    "entertainment": 5,
+    "family": 1,
+    "general": 19,
+    "kids": 1,
+    "music": 9,
+    "news": 1,
+    "outdoor": 1,
+    "religious": 7,
+    "sports": 2,
+    "travel": 1,
+    "undefined": 6
+   }
+  },
+  {
+   "code": "cu",
+   "count": 4,
+   "path": "by-country/cu.m3u",
+   "categories": {
+    "general": 2,
+    "news": 2
+   }
+  },
+  {
+   "code": "cv",
+   "count": 1,
+   "path": "by-country/cv.m3u",
+   "categories": {
+    "music": 1
+   }
+  },
+  {
+   "code": "cw",
+   "count": 2,
+   "path": "by-country/cw.m3u",
+   "categories": {
+    "music": 2
+   }
+  },
+  {
+   "code": "cy",
+   "count": 11,
+   "path": "by-country/cy.m3u",
+   "categories": {
+    "cyprus": 1,
+    "entertainment": 1,
+    "general": 1,
+    "kids": 1,
+    "religious": 3,
+    "undefined": 5
+   }
+  },
+  {
+   "code": "cz",
+   "count": 100,
+   "path": "by-country/cz.m3u",
+   "categories": {
+    "documentary": 8,
+    "entertainment": 1,
+    "general": 18,
+    "kids": 7,
+    "lifestyle": 2,
+    "movies": 12,
+    "music": 12,
+    "news": 3,
+    "sports": 10,
+    "travel": 1,
+    "undefined": 27
+   }
+  },
+  {
+   "code": "de",
+   "count": 167,
+   "path": "by-country/de.m3u",
+   "categories": {
+    "auto": 1,
+    "comedy": 5,
+    "culture": 1,
+    "documentary": 6,
+    "education": 3,
+    "entertainment": 10,
+    "family": 1,
+    "general": 48,
+    "germany": 3,
+    "kids": 6,
+    "legislative": 1,
+    "lifestyle": 2,
+    "movies": 1,
+    "music": 9,
+    "news": 6,
+    "news-ar": 1,
+    "news-es": 1,
+    "religious": 7,
+    "series": 3,
+    "shop": 5,
+    "sports": 3,
+    "undefined": 46
+   }
+  },
+  {
+   "code": "dk",
+   "count": 5,
+   "path": "by-country/dk.m3u",
+   "categories": {
+    "denmark": 1,
+    "general": 2,
+    "legislative": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "do",
+   "count": 217,
+   "path": "by-country/do.m3u",
+   "categories": {
+    "animation": 1,
+    "culture": 1,
+    "documentary": 1,
+    "entertainment": 21,
+    "family": 1,
+    "general": 148,
+    "kids": 3,
+    "lifestyle": 1,
+    "movies": 2,
+    "music": 7,
+    "news": 13,
+    "religious": 10,
+    "shop": 1,
+    "sports": 2,
+    "travel": 3,
+    "undefined": 4
+   }
+  },
+  {
+   "code": "dz",
+   "count": 3,
+   "path": "by-country/dz.m3u",
+   "categories": {
+    "general": 1,
+    "kids": 1,
+    "news": 1
+   }
+  },
+  {
+   "code": "ec",
+   "count": 57,
+   "path": "by-country/ec.m3u",
+   "categories": {
+    "culture": 2,
+    "education": 1,
+    "entertainment": 4,
+    "general": 27,
+    "legislative": 1,
+    "music": 13,
+    "news": 2,
+    "religious": 3,
+    "sports": 1,
+    "undefined": 3
+   }
+  },
+  {
+   "code": "ee",
+   "count": 22,
+   "path": "by-country/ee.m3u",
+   "categories": {
+    "culture": 1,
+    "entertainment": 2,
+    "estonia": 5,
+    "general": 1,
+    "kids": 1,
+    "music": 9,
+    "religious": 2,
+    "series": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "eg",
+   "count": 13,
+   "path": "by-country/eg.m3u",
+   "categories": {
+    "general": 4,
+    "kids": 1,
+    "movies": 1,
+    "music": 2,
+    "news": 1,
+    "religious": 5
+   }
+  },
+  {
+   "code": "eh",
+   "count": 1,
+   "path": "by-country/eh.m3u",
+   "categories": {
+    "general": 1
+   }
+  },
+  {
+   "code": "es",
+   "count": 203,
+   "path": "by-country/es.m3u",
+   "categories": {
+    "business": 1,
+    "classic": 1,
+    "comedy": 1,
+    "culture": 3,
+    "documentary": 1,
+    "education": 1,
+    "entertainment": 7,
+    "general": 116,
+    "kids": 5,
+    "legislative": 1,
+    "lifestyle": 1,
+    "mexico": 1,
+    "movies": 9,
+    "music": 15,
+    "news": 16,
+    "news-es": 1,
+    "public": 24,
+    "religious": 8,
+    "series": 8,
+    "spain": 6,
+    "sports": 4,
+    "undefined": 2,
+    "weather": 1
+   }
+  },
+  {
+   "code": "fi",
+   "count": 39,
+   "path": "by-country/fi.m3u",
+   "categories": {
+    "entertainment": 3,
+    "estonia": 1,
+    "finland": 19,
+    "general": 5,
+    "movies": 1,
+    "music": 1,
+    "news": 1,
+    "religious": 3,
+    "undefined": 5
+   }
+  },
+  {
+   "code": "fo",
+   "count": 2,
+   "path": "by-country/fo.m3u",
+   "categories": {
+    "faroe-islands": 2
+   }
+  },
+  {
+   "code": "fr",
+   "count": 185,
+   "path": "by-country/fr.m3u",
+   "categories": {
+    "animation": 3,
+    "auto": 1,
+    "classic": 1,
+    "comedy": 3,
+    "cooking": 1,
+    "culture": 1,
+    "documentary": 4,
+    "education": 2,
+    "entertainment": 13,
+    "france": 1,
+    "general": 24,
+    "interactive": 1,
+    "kids": 8,
+    "legislative": 1,
+    "lifestyle": 4,
+    "movies": 16,
+    "music": 41,
+    "news": 23,
+    "outdoor": 1,
+    "relax": 1,
+    "religious": 4,
+    "science": 1,
+    "series": 4,
+    "sports": 21,
+    "undefined": 14,
+    "vod": 3
+   }
+  },
+  {
+   "code": "ge",
+   "count": 10,
+   "path": "by-country/ge.m3u",
+   "categories": {
+    "business": 1,
+    "general": 4,
+    "news": 2,
+    "religious": 1,
+    "sports": 2
+   }
+  },
+  {
+   "code": "gf",
+   "count": 1,
+   "path": "by-country/gf.m3u",
+   "categories": {
+    "general": 1
+   }
+  },
+  {
+   "code": "gh",
+   "count": 3,
+   "path": "by-country/gh.m3u",
+   "categories": {
+    "news": 1,
+    "religious": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "gn",
+   "count": 5,
+   "path": "by-country/gn.m3u",
+   "categories": {
+    "general": 2,
+    "movies": 1,
+    "news": 2
+   }
+  },
+  {
+   "code": "gp",
+   "count": 4,
+   "path": "by-country/gp.m3u",
+   "categories": {
+    "general": 1,
+    "music": 3
+   }
+  },
+  {
+   "code": "gq",
+   "count": 2,
+   "path": "by-country/gq.m3u",
+   "categories": {
+    "entertainment": 1,
+    "general": 1
+   }
+  },
+  {
+   "code": "gr",
+   "count": 79,
+   "path": "by-country/gr.m3u",
+   "categories": {
+    "entertainment": 4,
+    "general": 29,
+    "greece": 15,
+    "legislative": 1,
+    "movies": 2,
+    "music": 9,
+    "news": 11,
+    "religious": 1,
+    "shop": 2,
+    "undefined": 9
+   }
+  },
+  {
+   "code": "gt",
+   "count": 31,
+   "path": "by-country/gt.m3u",
+   "categories": {
+    "classic": 1,
+    "education": 1,
+    "entertainment": 2,
+    "general": 14,
+    "legislative": 1,
+    "movies": 1,
+    "religious": 9,
+    "undefined": 2
+   }
+  },
+  {
+   "code": "gu",
+   "count": 2,
+   "path": "by-country/gu.m3u",
+   "categories": {
+    "music": 1,
+    "news": 1
+   }
+  },
+  {
+   "code": "gy",
+   "count": 1,
+   "path": "by-country/gy.m3u",
+   "categories": {
+    "general": 1
+   }
+  },
+  {
+   "code": "hk",
+   "count": 5,
+   "path": "by-country/hk.m3u",
+   "categories": {
+    "entertainment": 1,
+    "general": 1,
+    "news": 1,
+    "undefined": 2
+   }
+  },
+  {
+   "code": "hn",
+   "count": 52,
+   "path": "by-country/hn.m3u",
+   "categories": {
+    "education": 2,
+    "entertainment": 5,
+    "general": 20,
+    "kids": 1,
+    "legislative": 1,
+    "music": 4,
+    "news": 5,
+    "religious": 12,
+    "sports": 1,
+    "undefined": 2
+   }
+  },
+  {
+   "code": "hr",
+   "count": 9,
+   "path": "by-country/hr.m3u",
+   "categories": {
+    "auto": 1,
+    "croatia": 1,
+    "entertainment": 1,
+    "general": 3,
+    "music": 2,
+    "news": 1
+   }
+  },
+  {
+   "code": "ht",
+   "count": 7,
+   "path": "by-country/ht.m3u",
+   "categories": {
+    "general": 2,
+    "music": 1,
+    "news": 1,
+    "religious": 3
+   }
+  },
+  {
+   "code": "hu",
+   "count": 111,
+   "path": "by-country/hu.m3u",
+   "categories": {
+    "comedy": 1,
+    "cooking": 1,
+    "culture": 2,
+    "documentary": 5,
+    "education": 2,
+    "entertainment": 12,
+    "general": 33,
+    "kids": 9,
+    "lifestyle": 3,
+    "movies": 6,
+    "music": 3,
+    "news": 2,
+    "outdoor": 2,
+    "religious": 2,
+    "science": 1,
+    "sports": 6,
+    "travel": 1,
+    "undefined": 22
+   }
+  },
+  {
+   "code": "id",
+   "count": 99,
+   "path": "by-country/id.m3u",
+   "categories": {
+    "cooking": 1,
+    "culture": 2,
+    "education": 1,
+    "entertainment": 2,
+    "general": 50,
+    "interactive": 1,
+    "lifestyle": 1,
+    "music": 1,
+    "news": 4,
+    "religious": 10,
+    "undefined": 31
+   }
+  },
+  {
+   "code": "ie",
+   "count": 10,
+   "path": "by-country/ie.m3u",
+   "categories": {
+    "general": 1,
+    "ireland": 3,
+    "kids": 1,
+    "news": 1,
+    "sports": 1,
+    "undefined": 3
+   }
+  },
+  {
+   "code": "il",
+   "count": 74,
+   "path": "by-country/il.m3u",
+   "categories": {
+    "classic": 1,
+    "cooking": 1,
+    "culture": 1,
+    "education": 1,
+    "entertainment": 7,
+    "general": 8,
+    "kids": 10,
+    "legislative": 1,
+    "lifestyle": 2,
+    "movies": 10,
+    "music": 2,
+    "news": 6,
+    "religious": 3,
+    "series": 3,
+    "sports": 8,
+    "undefined": 11
+   }
+  },
+  {
+   "code": "in",
+   "count": 694,
+   "path": "by-country/in.m3u",
+   "categories": {
+    "auto": 1,
+    "business": 8,
+    "classic": 2,
+    "comedy": 3,
+    "cooking": 1,
+    "culture": 5,
+    "documentary": 8,
+    "education": 6,
+    "entertainment": 112,
+    "general": 51,
+    "kids": 6,
+    "legislative": 3,
+    "lifestyle": 9,
+    "movies": 46,
+    "music": 53,
+    "news": 241,
+    "outdoor": 1,
+    "religious": 109,
+    "science": 2,
+    "sports": 4,
+    "travel": 2,
+    "undefined": 32,
+    "weather": 1
+   }
+  },
+  {
+   "code": "iq",
+   "count": 42,
+   "path": "by-country/iq.m3u",
+   "categories": {
+    "culture": 1,
+    "documentary": 1,
+    "entertainment": 1,
+    "family": 1,
+    "general": 4,
+    "kids": 1,
+    "music": 1,
+    "news": 11,
+    "religious": 17,
+    "undefined": 7
+   }
+  },
+  {
+   "code": "ir",
+   "count": 91,
+   "path": "by-country/ir.m3u",
+   "categories": {
+    "classic": 1,
+    "culture": 2,
+    "entertainment": 7,
+    "family": 1,
+    "general": 30,
+    "iran": 2,
+    "kids": 2,
+    "movies": 8,
+    "music": 1,
+    "news": 4,
+    "religious": 7,
+    "series": 1,
+    "sports": 2,
+    "undefined": 23
+   }
+  },
+  {
+   "code": "is",
+   "count": 4,
+   "path": "by-country/is.m3u",
+   "categories": {
+    "general": 2,
+    "music": 1,
+    "news": 1
+   }
+  },
+  {
+   "code": "it",
+   "count": 468,
+   "path": "by-country/it.m3u",
+   "categories": {
+    "animation": 1,
+    "auto": 1,
+    "business": 1,
+    "comedy": 1,
+    "cooking": 1,
+    "culture": 4,
+    "documentary": 1,
+    "education": 1,
+    "entertainment": 7,
+    "general": 209,
+    "kids": 7,
+    "legislative": 2,
+    "lifestyle": 4,
+    "music": 23,
+    "news": 9,
+    "outdoor": 5,
+    "religious": 11,
+    "series": 1,
+    "shop": 2,
+    "sports": 10,
+    "travel": 3,
+    "undefined": 60,
+    "vod": 112
+   }
+  },
+  {
+   "code": "jm",
+   "count": 6,
+   "path": "by-country/jm.m3u",
+   "categories": {
+    "general": 1,
+    "music": 1,
+    "religious": 4
+   }
+  },
+  {
+   "code": "jo",
+   "count": 15,
+   "path": "by-country/jo.m3u",
+   "categories": {
+    "comedy": 1,
+    "cooking": 1,
+    "general": 2,
+    "music": 1,
+    "news": 2,
+    "sports": 1,
+    "undefined": 7
+   }
+  },
+  {
+   "code": "jp",
+   "count": 18,
+   "path": "by-country/jp.m3u",
+   "categories": {
+    "culture": 1,
+    "entertainment": 1,
+    "general": 7,
+    "japan": 4,
+    "news": 1,
+    "religious": 1,
+    "shop": 3,
+    "weather": 1
+   }
+  },
+  {
+   "code": "ke",
+   "count": 9,
+   "path": "by-country/ke.m3u",
+   "categories": {
+    "general": 4,
+    "kids": 1,
+    "religious": 3,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "kg",
+   "count": 4,
+   "path": "by-country/kg.m3u",
+   "categories": {
+    "culture": 2,
+    "education": 1,
+    "entertainment": 1,
+    "general": 1,
+    "kids": 1
+   }
+  },
+  {
+   "code": "kh",
+   "count": 10,
+   "path": "by-country/kh.m3u",
+   "categories": {
+    "education": 5,
+    "entertainment": 1,
+    "general": 1,
+    "news": 1,
+    "outdoor": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "kn",
+   "count": 3,
+   "path": "by-country/kn.m3u",
+   "categories": {
+    "general": 3
+   }
+  },
+  {
+   "code": "kp",
+   "count": 3,
+   "path": "by-country/kp.m3u",
+   "categories": {
+    "education": 1,
+    "general": 1,
+    "sports": 1
+   }
+  },
+  {
+   "code": "kr",
+   "count": 54,
+   "path": "by-country/kr.m3u",
+   "categories": {
+    "education": 7,
+    "entertainment": 1,
+    "general": 19,
+    "kids": 1,
+    "korea": 3,
+    "legislative": 1,
+    "music": 1,
+    "news": 4,
+    "religious": 5,
+    "shop": 13,
+    "uk": 1,
+    "undefined": 2
+   }
+  },
+  {
+   "code": "kw",
+   "count": 8,
+   "path": "by-country/kw.m3u",
+   "categories": {
+    "culture": 2,
+    "general": 1,
+    "news": 1,
+    "religious": 3,
+    "sports": 2
+   }
+  },
+  {
+   "code": "kz",
+   "count": 10,
+   "path": "by-country/kz.m3u",
+   "categories": {
+    "culture": 1,
+    "general": 6,
+    "kazakhstan": 1,
+    "sports": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "la",
+   "count": 8,
+   "path": "by-country/la.m3u",
+   "categories": {
+    "entertainment": 2,
+    "general": 2,
+    "music": 1,
+    "news": 1,
+    "shop": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "lb",
+   "count": 26,
+   "path": "by-country/lb.m3u",
+   "categories": {
+    "general": 7,
+    "kids": 1,
+    "lebanon": 1,
+    "music": 5,
+    "news": 6,
+    "religious": 4,
+    "undefined": 2
+   }
+  },
+  {
+   "code": "lc",
+   "count": 1,
+   "path": "by-country/lc.m3u",
+   "categories": {
+    "general": 1
+   }
+  },
+  {
+   "code": "lk",
+   "count": 6,
+   "path": "by-country/lk.m3u",
+   "categories": {
+    "culture": 1,
+    "entertainment": 1,
+    "religious": 1,
+    "undefined": 3
+   }
+  },
+  {
+   "code": "lt",
+   "count": 7,
+   "path": "by-country/lt.m3u",
+   "categories": {
+    "entertainment": 1,
+    "general": 2,
+    "music": 3,
+    "news": 1
+   }
+  },
+  {
+   "code": "lu",
+   "count": 11,
+   "path": "by-country/lu.m3u",
+   "categories": {
+    "business": 1,
+    "culture": 1,
+    "entertainment": 2,
+    "general": 5,
+    "lifestyle": 2,
+    "music": 2
+   }
+  },
+  {
+   "code": "lv",
+   "count": 5,
+   "path": "by-country/lv.m3u",
+   "categories": {
+    "entertainment": 1,
+    "general": 1,
+    "latvia": 1,
+    "music": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "ly",
+   "count": 4,
+   "path": "by-country/ly.m3u",
+   "categories": {
+    "general": 3,
+    "news": 1
+   }
+  },
+  {
+   "code": "ma",
+   "count": 10,
+   "path": "by-country/ma.m3u",
+   "categories": {
+    "culture": 1,
+    "general": 5,
+    "news": 3,
+    "sports": 1
+   }
+  },
+  {
+   "code": "mc",
+   "count": 3,
+   "path": "by-country/mc.m3u",
+   "categories": {
+    "general": 1,
+    "lifestyle": 1,
+    "news": 1
+   }
+  },
+  {
+   "code": "md",
+   "count": 18,
+   "path": "by-country/md.m3u",
+   "categories": {
+    "entertainment": 1,
+    "general": 7,
+    "legislative": 1,
+    "music": 6,
+    "news": 1,
+    "outdoor": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "me",
+   "count": 3,
+   "path": "by-country/me.m3u",
+   "categories": {
+    "general": 3
+   }
+  },
+  {
+   "code": "mk",
+   "count": 10,
+   "path": "by-country/mk.m3u",
+   "categories": {
+    "general": 3,
+    "music": 2,
+    "north-macedonia": 5
+   }
+  },
+  {
+   "code": "ml",
+   "count": 1,
+   "path": "by-country/ml.m3u",
+   "categories": {
+    "religious": 1
+   }
+  },
+  {
+   "code": "mm",
+   "count": 13,
+   "path": "by-country/mm.m3u",
+   "categories": {
+    "culture": 1,
+    "documentary": 2,
+    "entertainment": 3,
+    "general": 3,
+    "lifestyle": 1,
+    "movies": 1,
+    "news": 2,
+    "sports": 1
+   }
+  },
+  {
+   "code": "mn",
+   "count": 3,
+   "path": "by-country/mn.m3u",
+   "categories": {
+    "business": 1,
+    "movies": 1,
+    "news": 1,
+    "sports": 1
+   }
+  },
+  {
+   "code": "mq",
+   "count": 5,
+   "path": "by-country/mq.m3u",
+   "categories": {
+    "family": 1,
+    "general": 1,
+    "music": 3,
+    "religious": 1
+   }
+  },
+  {
+   "code": "mr",
+   "count": 1,
+   "path": "by-country/mr.m3u",
+   "categories": {
+    "news": 1
+   }
+  },
+  {
+   "code": "mt",
+   "count": 3,
+   "path": "by-country/mt.m3u",
+   "categories": {
+    "culture": 1,
+    "general": 1,
+    "malta": 1
+   }
+  },
+  {
+   "code": "mv",
+   "count": 3,
+   "path": "by-country/mv.m3u",
+   "categories": {
+    "general": 2,
+    "news": 1
+   }
+  },
+  {
+   "code": "mw",
+   "count": 1,
+   "path": "by-country/mw.m3u",
+   "categories": {
+    "sports": 1
+   }
+  },
+  {
+   "code": "mx",
+   "count": 104,
+   "path": "by-country/mx.m3u",
+   "categories": {
+    "animation": 1,
+    "culture": 4,
+    "documentary": 1,
+    "education": 6,
+    "entertainment": 9,
+    "general": 33,
+    "kids": 1,
+    "legislative": 4,
+    "mexico": 4,
+    "movies": 9,
+    "music": 4,
+    "news": 5,
+    "public": 1,
+    "religious": 3,
+    "series": 2,
+    "sports": 7,
+    "travel": 1,
+    "undefined": 17,
+    "weather": 1
+   }
+  },
+  {
+   "code": "my",
+   "count": 2,
+   "path": "by-country/my.m3u",
+   "categories": {
+    "kids": 1,
+    "movies": 1
+   }
+  },
+  {
+   "code": "mz",
+   "count": 5,
+   "path": "by-country/mz.m3u",
+   "categories": {
+    "education": 1,
+    "general": 2,
+    "kids": 1,
+    "religious": 1
+   }
+  },
+  {
+   "code": "na",
+   "count": 1,
+   "path": "by-country/na.m3u",
+   "categories": {
+    "music": 1
+   }
+  },
+  {
+   "code": "nc",
+   "count": 1,
+   "path": "by-country/nc.m3u",
+   "categories": {
+    "general": 1
+   }
+  },
+  {
+   "code": "ng",
+   "count": 29,
+   "path": "by-country/ng.m3u",
+   "categories": {
+    "culture": 3,
+    "family": 1,
+    "general": 6,
+    "movies": 1,
+    "news": 3,
+    "nigeria": 1,
+    "religious": 10,
+    "undefined": 6
+   }
+  },
+  {
+   "code": "ni",
+   "count": 7,
+   "path": "by-country/ni.m3u",
+   "categories": {
+    "general": 2,
+    "music": 2,
+    "news": 1,
+    "religious": 2
+   }
+  },
+  {
+   "code": "nl",
+   "count": 114,
+   "path": "by-country/nl.m3u",
+   "categories": {
+    "auto": 1,
+    "classic": 1,
+    "culture": 2,
+    "documentary": 3,
+    "entertainment": 6,
+    "general": 42,
+    "kids": 1,
+    "lifestyle": 2,
+    "movies": 2,
+    "music": 10,
+    "netherlands": 7,
+    "news": 2,
+    "outdoor": 1,
+    "public": 1,
+    "relax": 1,
+    "science": 1,
+    "series": 1,
+    "sports": 5,
+    "travel": 1,
+    "undefined": 33
+   }
+  },
+  {
+   "code": "no",
+   "count": 3,
+   "path": "by-country/no.m3u",
+   "categories": {
+    "auto": 1,
+    "general": 2
+   }
+  },
+  {
+   "code": "np",
+   "count": 8,
+   "path": "by-country/np.m3u",
+   "categories": {
+    "entertainment": 3,
+    "general": 6,
+    "religious": 2
+   }
+  },
+  {
+   "code": "nz",
+   "count": 6,
+   "path": "by-country/nz.m3u",
+   "categories": {
+    "legislative": 1,
+    "lifestyle": 1,
+    "music": 1,
+    "religious": 1,
+    "undefined": 2
+   }
+  },
+  {
+   "code": "om",
+   "count": 4,
+   "path": "by-country/om.m3u",
+   "categories": {
+    "general": 1,
+    "news": 1,
+    "religious": 1,
+    "sports": 1
+   }
+  },
+  {
+   "code": "pa",
+   "count": 14,
+   "path": "by-country/pa.m3u",
+   "categories": {
+    "animation": 1,
+    "entertainment": 1,
+    "general": 2,
+    "music": 6,
+    "religious": 4
+   }
+  },
+  {
+   "code": "pe",
+   "count": 132,
+   "path": "by-country/pe.m3u",
+   "categories": {
+    "culture": 3,
+    "entertainment": 1,
+    "general": 63,
+    "kids": 2,
+    "music": 12,
+    "news": 12,
+    "outdoor": 1,
+    "peru": 4,
+    "religious": 2,
+    "series": 1,
+    "sports": 9,
+    "undefined": 22
+   }
+  },
+  {
+   "code": "pg",
+   "count": 1,
+   "path": "by-country/pg.m3u",
+   "categories": {
+    "general": 1
+   }
+  },
+  {
+   "code": "ph",
+   "count": 12,
+   "path": "by-country/ph.m3u",
+   "categories": {
+    "general": 1,
+    "news": 2,
+    "religious": 4,
+    "sports": 3,
+    "travel": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "pk",
+   "count": 56,
+   "path": "by-country/pk.m3u",
+   "categories": {
+    "animation": 1,
+    "cooking": 1,
+    "education": 1,
+    "entertainment": 7,
+    "general": 5,
+    "kids": 2,
+    "movies": 1,
+    "music": 2,
+    "news": 19,
+    "religious": 8,
+    "sports": 4,
+    "travel": 1,
+    "undefined": 6
+   }
+  },
+  {
+   "code": "pl",
+   "count": 95,
+   "path": "by-country/pl.m3u",
+   "categories": {
+    "auto": 1,
+    "business": 1,
+    "documentary": 1,
+    "entertainment": 5,
+    "general": 12,
+    "kids": 5,
+    "movies": 24,
+    "music": 4,
+    "news": 4,
+    "poland": 7,
+    "religious": 1,
+    "series": 1,
+    "sports": 1,
+    "undefined": 30
+   }
+  },
+  {
+   "code": "pr",
+   "count": 20,
+   "path": "by-country/pr.m3u",
+   "categories": {
+    "business": 1,
+    "entertainment": 1,
+    "general": 2,
+    "music": 2,
+    "news": 1,
+    "religious": 9,
+    "travel": 1,
+    "undefined": 3
+   }
+  },
+  {
+   "code": "ps",
+   "count": 17,
+   "path": "by-country/ps.m3u",
+   "categories": {
+    "education": 1,
+    "general": 8,
+    "music": 1,
+    "news": 4,
+    "undefined": 4
+   }
+  },
+  {
+   "code": "pt",
+   "count": 38,
+   "path": "by-country/pt.m3u",
+   "categories": {
+    "animation": 1,
+    "entertainment": 1,
+    "general": 7,
+    "kids": 1,
+    "legislative": 1,
+    "movies": 2,
+    "music": 3,
+    "news": 3,
+    "portugal": 1,
+    "religious": 16,
+    "series": 1,
+    "sports": 3
+   }
+  },
+  {
+   "code": "py",
+   "count": 34,
+   "path": "by-country/py.m3u",
+   "categories": {
+    "business": 1,
+    "entertainment": 1,
+    "general": 17,
+    "legislative": 2,
+    "lifestyle": 1,
+    "movies": 1,
+    "music": 6,
+    "news": 4,
+    "science": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "qa",
+   "count": 16,
+   "path": "by-country/qa.m3u",
+   "categories": {
+    "general": 2,
+    "news": 8,
+    "news-ar": 1,
+    "qatar": 4,
+    "religious": 1
+   }
+  },
+  {
+   "code": "ro",
+   "count": 188,
+   "path": "by-country/ro.m3u",
+   "categories": {
+    "animation": 1,
+    "business": 2,
+    "classic": 1,
+    "comedy": 4,
+    "cooking": 3,
+    "culture": 2,
+    "documentary": 5,
+    "education": 1,
+    "entertainment": 7,
+    "general": 54,
+    "kids": 8,
+    "lifestyle": 5,
+    "movies": 11,
+    "music": 33,
+    "news": 15,
+    "outdoor": 1,
+    "religious": 4,
+    "romania": 2,
+    "series": 3,
+    "sports": 14,
+    "travel": 3,
+    "undefined": 19
+   }
+  },
+  {
+   "code": "rs",
+   "count": 30,
+   "path": "by-country/rs.m3u",
+   "categories": {
+    "cooking": 1,
+    "general": 15,
+    "music": 7,
+    "news": 2,
+    "religious": 1,
+    "serbia": 2,
+    "series": 1,
+    "sports": 1
+   }
+  },
+  {
+   "code": "ru",
+   "count": 279,
+   "path": "by-country/ru.m3u",
+   "categories": {
+    "animation": 3,
+    "auto": 1,
+    "business": 2,
+    "classic": 5,
+    "comedy": 5,
+    "cooking": 1,
+    "culture": 7,
+    "documentary": 5,
+    "entertainment": 10,
+    "family": 1,
+    "general": 90,
+    "kids": 9,
+    "legislative": 1,
+    "lifestyle": 4,
+    "movies": 41,
+    "music": 13,
+    "news": 19,
+    "outdoor": 2,
+    "relax": 1,
+    "religious": 7,
+    "series": 5,
+    "shop": 5,
+    "sports": 5,
+    "travel": 3,
+    "undefined": 40
+   }
+  },
+  {
+   "code": "rw",
+   "count": 7,
+   "path": "by-country/rw.m3u",
+   "categories": {
+    "entertainment": 1,
+    "general": 5,
+    "music": 1
+   }
+  },
+  {
+   "code": "sa",
+   "count": 42,
+   "path": "by-country/sa.m3u",
+   "categories": {
+    "business": 1,
+    "classic": 1,
+    "culture": 1,
+    "general": 2,
+    "kids": 1,
+    "movies": 5,
+    "music": 9,
+    "news": 4,
+    "news-ar": 1,
+    "religious": 4,
+    "saudi-arabia": 5,
+    "series": 3,
+    "undefined": 6
+   }
+  },
+  {
+   "code": "sd",
+   "count": 3,
+   "path": "by-country/sd.m3u",
+   "categories": {
+    "education": 1,
+    "news": 2,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "se",
+   "count": 62,
+   "path": "by-country/se.m3u",
+   "categories": {
+    "animation": 2,
+    "comedy": 14,
+    "cooking": 2,
+    "culture": 1,
+    "entertainment": 19,
+    "general": 1,
+    "kids": 3,
+    "lifestyle": 2,
+    "news": 3,
+    "series": 16,
+    "sports": 1,
+    "sweden": 2
+   }
+  },
+  {
+   "code": "sg",
+   "count": 17,
+   "path": "by-country/sg.m3u",
+   "categories": {
+    "animation": 5,
+    "documentary": 1,
+    "entertainment": 4,
+    "general": 1,
+    "kids": 4,
+    "movies": 5,
+    "news": 2,
+    "series": 2
+   }
+  },
+  {
+   "code": "si",
+   "count": 3,
+   "path": "by-country/si.m3u",
+   "categories": {
+    "undefined": 3
+   }
+  },
+  {
+   "code": "sk",
+   "count": 39,
+   "path": "by-country/sk.m3u",
+   "categories": {
+    "comedy": 1,
+    "documentary": 1,
+    "general": 17,
+    "kids": 2,
+    "legislative": 1,
+    "news": 2,
+    "religious": 1,
+    "sports": 1,
+    "undefined": 13
+   }
+  },
+  {
+   "code": "sl",
+   "count": 1,
+   "path": "by-country/sl.m3u",
+   "categories": {
+    "religious": 1
+   }
+  },
+  {
+   "code": "sn",
+   "count": 8,
+   "path": "by-country/sn.m3u",
+   "categories": {
+    "general": 4,
+    "music": 1,
+    "religious": 2,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "so",
+   "count": 5,
+   "path": "by-country/so.m3u",
+   "categories": {
+    "general": 4,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "sr",
+   "count": 2,
+   "path": "by-country/sr.m3u",
+   "categories": {
+    "culture": 1,
+    "religious": 1
+   }
+  },
+  {
+   "code": "sv",
+   "count": 17,
+   "path": "by-country/sv.m3u",
+   "categories": {
+    "animation": 3,
+    "entertainment": 3,
+    "family": 1,
+    "general": 10,
+    "religious": 6,
+    "series": 3
+   }
+  },
+  {
+   "code": "sx",
+   "count": 5,
+   "path": "by-country/sx.m3u",
+   "categories": {
+    "entertainment": 1,
+    "kids": 1,
+    "movies": 1,
+    "music": 1,
+    "religious": 1
+   }
+  },
+  {
+   "code": "sy",
+   "count": 9,
+   "path": "by-country/sy.m3u",
+   "categories": {
+    "family": 1,
+    "general": 3,
+    "news": 4,
+    "sports": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "tg",
+   "count": 3,
+   "path": "by-country/tg.m3u",
+   "categories": {
+    "entertainment": 1,
+    "general": 1,
+    "religious": 1
+   }
+  },
+  {
+   "code": "th",
+   "count": 52,
+   "path": "by-country/th.m3u",
+   "categories": {
+    "education": 16,
+    "entertainment": 4,
+    "general": 10,
+    "kids": 1,
+    "legislative": 1,
+    "news": 3,
+    "religious": 2,
+    "sports": 1,
+    "undefined": 14
+   }
+  },
+  {
+   "code": "tj",
+   "count": 3,
+   "path": "by-country/tj.m3u",
+   "categories": {
+    "general": 2,
+    "sports": 1
+   }
+  },
+  {
+   "code": "tn",
+   "count": 4,
+   "path": "by-country/tn.m3u",
+   "categories": {
+    "general": 2,
+    "music": 1,
+    "news": 1
+   }
+  },
+  {
+   "code": "tr",
+   "count": 139,
+   "path": "by-country/tr.m3u",
+   "categories": {
+    "animation": 2,
+    "business": 2,
+    "culture": 3,
+    "education": 3,
+    "entertainment": 6,
+    "general": 42,
+    "kids": 5,
+    "lifestyle": 1,
+    "movies": 2,
+    "music": 14,
+    "news": 22,
+    "outdoor": 1,
+    "religious": 6,
+    "series": 1,
+    "sports": 2,
+    "turkey": 1,
+    "undefined": 33
+   }
+  },
+  {
+   "code": "tt",
+   "count": 6,
+   "path": "by-country/tt.m3u",
+   "categories": {
+    "entertainment": 2,
+    "lifestyle": 1,
+    "music": 2,
+    "religious": 2
+   }
+  },
+  {
+   "code": "tw",
+   "count": 8,
+   "path": "by-country/tw.m3u",
+   "categories": {
+    "entertainment": 2,
+    "general": 1,
+    "news": 1,
+    "religious": 3,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "tz",
+   "count": 3,
+   "path": "by-country/tz.m3u",
+   "categories": {
+    "religious": 3
+   }
+  },
+  {
+   "code": "ua",
+   "count": 89,
+   "path": "by-country/ua.m3u",
+   "categories": {
+    "business": 1,
+    "entertainment": 4,
+    "general": 25,
+    "kids": 3,
+    "legislative": 1,
+    "lifestyle": 1,
+    "movies": 6,
+    "music": 4,
+    "news": 12,
+    "outdoor": 1,
+    "religious": 3,
+    "science": 1,
+    "series": 1,
+    "sports": 1,
+    "travel": 1,
+    "ukraine": 19,
+    "undefined": 7
+   }
+  },
+  {
+   "code": "ug",
+   "count": 14,
+   "path": "by-country/ug.m3u",
+   "categories": {
+    "entertainment": 2,
+    "general": 9,
+    "religious": 3
+   }
+  },
+  {
+   "code": "uk",
+   "count": 181,
+   "path": "by-country/uk.m3u",
+   "categories": {
+    "animation": 8,
+    "auto": 1,
+    "business": 2,
+    "comedy": 3,
+    "cooking": 2,
+    "culture": 2,
+    "documentary": 7,
+    "education": 5,
+    "entertainment": 15,
+    "general": 12,
+    "kids": 24,
+    "lifestyle": 2,
+    "movies": 8,
+    "music": 13,
+    "news": 9,
+    "outdoor": 2,
+    "poland": 1,
+    "relax": 2,
+    "religious": 26,
+    "science": 2,
+    "series": 6,
+    "shop": 5,
+    "sports": 13,
+    "travel": 1,
+    "uk": 15,
+    "undefined": 11,
+    "weather": 1
+   }
+  },
+  {
+   "code": "unknown",
+   "count": 24,
+   "path": "by-country/unknown.m3u",
+   "categories": {
+    "music-en": 1,
+    "vod-movies-en": 23
+   }
+  },
+  {
+   "code": "us",
+   "count": 1293,
+   "path": "by-country/us.m3u",
+   "categories": {
+    "animation": 39,
+    "auto": 12,
+    "business": 19,
+    "classic": 30,
+    "comedy": 33,
+    "cooking": 16,
+    "culture": 17,
+    "documentary": 37,
+    "education": 26,
+    "entertainment": 128,
+    "family": 18,
+    "general": 222,
+    "kids": 63,
+    "legislative": 56,
+    "lifestyle": 23,
+    "movies": 93,
+    "music": 39,
+    "news": 73,
+    "outdoor": 13,
+    "poland": 1,
+    "relax": 4,
+    "religious": 126,
+    "science": 5,
+    "series": 96,
+    "shop": 15,
+    "sports": 79,
+    "travel": 14,
+    "undefined": 61,
+    "usa": 14,
+    "weather": 9
+   }
+  },
+  {
+   "code": "uy",
+   "count": 9,
+   "path": "by-country/uy.m3u",
+   "categories": {
+    "entertainment": 1,
+    "general": 3,
+    "music": 1,
+    "religious": 3,
+    "sports": 1
+   }
+  },
+  {
+   "code": "uz",
+   "count": 2,
+   "path": "by-country/uz.m3u",
+   "categories": {
+    "general": 1,
+    "movies": 1
+   }
+  },
+  {
+   "code": "va",
+   "count": 1,
+   "path": "by-country/va.m3u",
+   "categories": {
+    "undefined": 1
+   }
+  },
+  {
+   "code": "ve",
+   "count": 61,
+   "path": "by-country/ve.m3u",
+   "categories": {
+    "animation": 2,
+    "culture": 2,
+    "education": 2,
+    "entertainment": 6,
+    "general": 30,
+    "kids": 1,
+    "lifestyle": 1,
+    "music": 6,
+    "news": 6,
+    "religious": 2,
+    "sports": 1,
+    "travel": 1,
+    "undefined": 1,
+    "venezuela": 2
+   }
+  },
+  {
+   "code": "vg",
+   "count": 2,
+   "path": "by-country/vg.m3u",
+   "categories": {
+    "general": 1,
+    "religious": 1
+   }
+  },
+  {
+   "code": "vn",
+   "count": 56,
+   "path": "by-country/vn.m3u",
+   "categories": {
+    "culture": 1,
+    "education": 1,
+    "entertainment": 6,
+    "general": 13,
+    "kids": 1,
+    "movies": 2,
+    "music": 1,
+    "news": 2,
+    "science": 1,
+    "shop": 2,
+    "sports": 5,
+    "travel": 1,
+    "undefined": 29
+   }
+  },
+  {
+   "code": "xk",
+   "count": 7,
+   "path": "by-country/xk.m3u",
+   "categories": {
+    "news": 2,
+    "undefined": 5
+   }
+  },
+  {
+   "code": "ye",
+   "count": 4,
+   "path": "by-country/ye.m3u",
+   "categories": {
+    "news": 2,
+    "religious": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "za",
+   "count": 17,
+   "path": "by-country/za.m3u",
+   "categories": {
+    "documentary": 1,
+    "education": 1,
+    "entertainment": 4,
+    "family": 3,
+    "general": 4,
+    "music": 1,
+    "news": 3,
+    "outdoor": 1,
+    "relax": 1,
+    "religious": 4,
+    "sports": 1,
+    "undefined": 1
+   }
+  },
+  {
+   "code": "zw",
+   "count": 1,
+   "path": "by-country/zw.m3u",
+   "categories": {
+    "religious": 1
+   }
+  }
+ ],
+ "categories": [
+  {
+   "slug": "albania",
+   "count": 3,
+   "path": "by-category/albania.m3u"
+  },
+  {
+   "slug": "animation",
+   "count": 87,
+   "path": "by-category/animation.m3u"
+  },
+  {
+   "slug": "argentina",
+   "count": 2,
+   "path": "by-category/argentina.m3u"
+  },
+  {
+   "slug": "australia",
+   "count": 7,
+   "path": "by-category/australia.m3u"
+  },
+  {
+   "slug": "austria",
+   "count": 1,
+   "path": "by-category/austria.m3u"
+  },
+  {
+   "slug": "auto",
+   "count": 24,
+   "path": "by-category/auto.m3u"
+  },
+  {
+   "slug": "belarus",
+   "count": 1,
+   "path": "by-category/belarus.m3u"
+  },
+  {
+   "slug": "belgium",
+   "count": 1,
+   "path": "by-category/belgium.m3u"
+  },
+  {
+   "slug": "bosnia-and-herzegovina",
+   "count": 2,
+   "path": "by-category/bosnia-and-herzegovina.m3u"
+  },
+  {
+   "slug": "brazil",
+   "count": 4,
+   "path": "by-category/brazil.m3u"
+  },
+  {
+   "slug": "business",
+   "count": 53,
+   "path": "by-category/business.m3u"
+  },
+  {
+   "slug": "chile",
+   "count": 5,
+   "path": "by-category/chile.m3u"
+  },
+  {
+   "slug": "china",
+   "count": 5,
+   "path": "by-category/china.m3u"
+  },
+  {
+   "slug": "classic",
+   "count": 51,
+   "path": "by-category/classic.m3u"
+  },
+  {
+   "slug": "comedy",
+   "count": 77,
+   "path": "by-category/comedy.m3u"
+  },
+  {
+   "slug": "cooking",
+   "count": 36,
+   "path": "by-category/cooking.m3u"
+  },
+  {
+   "slug": "costa-rica",
+   "count": 1,
+   "path": "by-category/costa-rica.m3u"
+  },
+  {
+   "slug": "croatia",
+   "count": 1,
+   "path": "by-category/croatia.m3u"
+  },
+  {
+   "slug": "culture",
+   "count": 126,
+   "path": "by-category/culture.m3u"
+  },
+  {
+   "slug": "cyprus",
+   "count": 1,
+   "path": "by-category/cyprus.m3u"
+  },
+  {
+   "slug": "denmark",
+   "count": 1,
+   "path": "by-category/denmark.m3u"
+  },
+  {
+   "slug": "documentary",
+   "count": 129,
+   "path": "by-category/documentary.m3u"
+  },
+  {
+   "slug": "education",
+   "count": 124,
+   "path": "by-category/education.m3u"
+  },
+  {
+   "slug": "entertainment",
+   "count": 576,
+   "path": "by-category/entertainment.m3u"
+  },
+  {
+   "slug": "estonia",
+   "count": 6,
+   "path": "by-category/estonia.m3u"
+  },
+  {
+   "slug": "family",
+   "count": 34,
+   "path": "by-category/family.m3u"
+  },
+  {
+   "slug": "faroe-islands",
+   "count": 2,
+   "path": "by-category/faroe-islands.m3u"
+  },
+  {
+   "slug": "finland",
+   "count": 19,
+   "path": "by-category/finland.m3u"
+  },
+  {
+   "slug": "france",
+   "count": 1,
+   "path": "by-category/france.m3u"
+  },
+  {
+   "slug": "general",
+   "count": 2109,
+   "path": "by-category/general.m3u"
+  },
+  {
+   "slug": "germany",
+   "count": 3,
+   "path": "by-category/germany.m3u"
+  },
+  {
+   "slug": "greece",
+   "count": 15,
+   "path": "by-category/greece.m3u"
+  },
+  {
+   "slug": "interactive",
+   "count": 2,
+   "path": "by-category/interactive.m3u"
+  },
+  {
+   "slug": "iran",
+   "count": 2,
+   "path": "by-category/iran.m3u"
+  },
+  {
+   "slug": "ireland",
+   "count": 3,
+   "path": "by-category/ireland.m3u"
+  },
+  {
+   "slug": "japan",
+   "count": 4,
+   "path": "by-category/japan.m3u"
+  },
+  {
+   "slug": "kazakhstan",
+   "count": 1,
+   "path": "by-category/kazakhstan.m3u"
+  },
+  {
+   "slug": "kids",
+   "count": 244,
+   "path": "by-category/kids.m3u"
+  },
+  {
+   "slug": "korea",
+   "count": 3,
+   "path": "by-category/korea.m3u"
+  },
+  {
+   "slug": "latvia",
+   "count": 1,
+   "path": "by-category/latvia.m3u"
+  },
+  {
+   "slug": "lebanon",
+   "count": 1,
+   "path": "by-category/lebanon.m3u"
+  },
+  {
+   "slug": "legislative",
+   "count": 89,
+   "path": "by-category/legislative.m3u"
+  },
+  {
+   "slug": "lifestyle",
+   "count": 85,
+   "path": "by-category/lifestyle.m3u"
+  },
+  {
+   "slug": "malta",
+   "count": 1,
+   "path": "by-category/malta.m3u"
+  },
+  {
+   "slug": "mexico",
+   "count": 5,
+   "path": "by-category/mexico.m3u"
+  },
+  {
+   "slug": "movies",
+   "count": 375,
+   "path": "by-category/movies.m3u"
+  },
+  {
+   "slug": "music",
+   "count": 573,
+   "path": "by-category/music.m3u"
+  },
+  {
+   "slug": "music-en",
+   "count": 1,
+   "path": "by-category/music-en.m3u"
+  },
+  {
+   "slug": "netherlands",
+   "count": 7,
+   "path": "by-category/netherlands.m3u"
+  },
+  {
+   "slug": "news",
+   "count": 762,
+   "path": "by-category/news.m3u"
+  },
+  {
+   "slug": "news-ar",
+   "count": 3,
+   "path": "by-category/news-ar.m3u"
+  },
+  {
+   "slug": "news-es",
+   "count": 2,
+   "path": "by-category/news-es.m3u"
+  },
+  {
+   "slug": "nigeria",
+   "count": 1,
+   "path": "by-category/nigeria.m3u"
+  },
+  {
+   "slug": "north-macedonia",
+   "count": 5,
+   "path": "by-category/north-macedonia.m3u"
+  },
+  {
+   "slug": "outdoor",
+   "count": 57,
+   "path": "by-category/outdoor.m3u"
+  },
+  {
+   "slug": "peru",
+   "count": 4,
+   "path": "by-category/peru.m3u"
+  },
+  {
+   "slug": "poland",
+   "count": 9,
+   "path": "by-category/poland.m3u"
+  },
+  {
+   "slug": "portugal",
+   "count": 1,
+   "path": "by-category/portugal.m3u"
+  },
+  {
+   "slug": "public",
+   "count": 27,
+   "path": "by-category/public.m3u"
+  },
+  {
+   "slug": "qatar",
+   "count": 4,
+   "path": "by-category/qatar.m3u"
+  },
+  {
+   "slug": "relax",
+   "count": 12,
+   "path": "by-category/relax.m3u"
+  },
+  {
+   "slug": "religious",
+   "count": 625,
+   "path": "by-category/religious.m3u"
+  },
+  {
+   "slug": "romania",
+   "count": 2,
+   "path": "by-category/romania.m3u"
+  },
+  {
+   "slug": "saudi-arabia",
+   "count": 5,
+   "path": "by-category/saudi-arabia.m3u"
+  },
+  {
+   "slug": "science",
+   "count": 16,
+   "path": "by-category/science.m3u"
+  },
+  {
+   "slug": "serbia",
+   "count": 2,
+   "path": "by-category/serbia.m3u"
+  },
+  {
+   "slug": "series",
+   "count": 173,
+   "path": "by-category/series.m3u"
+  },
+  {
+   "slug": "shop",
+   "count": 57,
+   "path": "by-category/shop.m3u"
+  },
+  {
+   "slug": "spain",
+   "count": 6,
+   "path": "by-category/spain.m3u"
+  },
+  {
+   "slug": "sports",
+   "count": 286,
+   "path": "by-category/sports.m3u"
+  },
+  {
+   "slug": "sweden",
+   "count": 2,
+   "path": "by-category/sweden.m3u"
+  },
+  {
+   "slug": "switzerland",
+   "count": 2,
+   "path": "by-category/switzerland.m3u"
+  },
+  {
+   "slug": "travel",
+   "count": 49,
+   "path": "by-category/travel.m3u"
+  },
+  {
+   "slug": "turkey",
+   "count": 1,
+   "path": "by-category/turkey.m3u"
+  },
+  {
+   "slug": "uk",
+   "count": 16,
+   "path": "by-category/uk.m3u"
+  },
+  {
+   "slug": "ukraine",
+   "count": 19,
+   "path": "by-category/ukraine.m3u"
+  },
+  {
+   "slug": "undefined",
+   "count": 873,
+   "path": "by-category/undefined.m3u"
+  },
+  {
+   "slug": "united-arab-emirates",
+   "count": 1,
+   "path": "by-category/united-arab-emirates.m3u"
+  },
+  {
+   "slug": "usa",
+   "count": 14,
+   "path": "by-category/usa.m3u"
+  },
+  {
+   "slug": "venezuela",
+   "count": 2,
+   "path": "by-category/venezuela.m3u"
+  },
+  {
+   "slug": "vod",
+   "count": 115,
+   "path": "by-category/vod.m3u"
+  },
+  {
+   "slug": "vod-movies-en",
+   "count": 23,
+   "path": "by-category/vod-movies-en.m3u"
+  },
+  {
+   "slug": "weather",
+   "count": 18,
+   "path": "by-category/weather.m3u"
+  }
+ ]
+}

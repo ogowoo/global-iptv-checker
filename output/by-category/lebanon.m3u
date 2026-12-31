@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CharityTV.lb" group-title="LB",CharityTV
+http://185.105.4.236:1935/live/ngrp:livestream_all/live.m3u8

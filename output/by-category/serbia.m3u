@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BlicTV.rs" tvg-logo="https://i.imgur.com/XM5Qz1i.png" group-title="RS",Blic TV
+https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="IDJTV.rs" tvg-logo="https://i.imgur.com/btvyrzr.png" group-title="RS",IDJ TV
+https://best-str.umn.cdn.united.cloud/stream?stream=hp1400&sp=idjtv&u=idjtv&p=In$trum300na765ta&channel=idjhd&player=m3u8

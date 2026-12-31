@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AlalamNewsChannel.ir" tvg-logo="https://i.imgur.com/UbD0Ndr.png" group-title="IR",Al-Alam News Network Ⓢ
+https://live2.alalam.ir/alalam.m3u8
+#EXTINF:-1 tvg-id="IRINN.ir" tvg-logo="https://i.imgur.com/7HL4joq.png" group-title="IR",IRINN
+http://185.9.2.18/chid_926/index.m3u8
