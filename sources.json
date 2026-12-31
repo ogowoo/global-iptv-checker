@@ -1,0 +1,13 @@
+{
+  "epg_url": "",
+  "sources": [
+    {
+      "name": "iptv-org",
+      "url": "https://iptv-org.github.io/iptv/index.m3u"
+    },
+    {
+      "name": "Free-TV",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+    }
+  ]
+}

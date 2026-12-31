@@ -1,0 +1,59 @@
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+from check_iptv import Channel, best_per_channel, dedupe, parse_hls, parse_m3u
+
+SAMPLE = """#EXTM3U
+#EXTINF:-1 tvg-id="NewsOne.us" tvg-logo="http://x/logo.png" group-title="News",News One
+#EXTVLCOPT:http-user-agent=CustomUA/1.0
+https://example.com/news.m3u8
+#EXTINF:-1 group-title="Sports",Sports HD
+http://example.com/sports.m3u8
+"""
+
+
+class ParseTest(unittest.TestCase):
+    def test_parse_m3u(self):
+        chans = parse_m3u(SAMPLE, "test")
+        self.assertEqual(len(chans), 2)
+        self.assertEqual(chans[0].tvg_id, "NewsOne.us")
+        self.assertEqual(chans[0].group, "News")
+        self.assertEqual(chans[0].user_agent, "CustomUA/1.0")
+        self.assertEqual(chans[1].name, "Sports HD")
+
+    def test_parse_hls_variants_and_segments(self):
+        master = """#EXTM3U
+#EXT-X-STREAM-INF:BANDWIDTH=800000,RESOLUTION=640x360
+low/index.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=3000000,RESOLUTION=1280x720
+hi/index.m3u8
+"""
+        hls = parse_hls(master, "https://cdn.example.com/live/master.m3u8")
+        self.assertEqual(len(hls["variants"]), 2)
+        self.assertEqual(hls["variants"][1]["url"],
+                         "https://cdn.example.com/live/hi/index.m3u8")
+        media = "#EXTM3U\n#EXTINF:6,\nseg1.ts\n#EXTINF:6,\nseg2.ts\n"
+        hls = parse_hls(media, "https://cdn.example.com/live/hi/index.m3u8")
+        self.assertEqual(hls["segments"][0],
+                         "https://cdn.example.com/live/hi/seg1.ts")
+
+    def test_dedupe_prefers_richer_metadata(self):
+        a = Channel(name="A", url="https://x/1.m3u8")
+        b = Channel(name="A", url="https://x/1.m3u8", tvg_id="A.us", group="News")
+        out = dedupe([a, b])
+        self.assertEqual(len(out), 1)
+        self.assertEqual(out[0].tvg_id, "A.us")
+
+    def test_best_per_channel_picks_highest_score(self):
+        a = Channel(name="A", url="https://x/1.m3u8", tvg_id="A.us", score=60)
+        b = Channel(name="A", url="https://y/1.m3u8", tvg_id="A.us", score=90)
+        c = Channel(name="B", url="https://x/2.m3u8", tvg_id="B.us", score=70)
+        best = best_per_channel([a, b, c])
+        self.assertEqual(len(best), 2)
+        self.assertIn(b, best)
+
+
+if __name__ == "__main__":
+    unittest.main()
