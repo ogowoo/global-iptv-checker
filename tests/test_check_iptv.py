@@ -3,7 +3,8 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
-from check_iptv import Channel, best_per_channel, dedupe, parse_hls, parse_m3u
+from check_iptv import (Channel, best_per_channel, categories, country_code,
+                       dedupe, parse_hls, parse_m3u, write_split_outputs)
 
 SAMPLE = """#EXTM3U
 #EXTINF:-1 tvg-id="NewsOne.us" tvg-logo="http://x/logo.png" group-title="News",News One
@@ -53,6 +54,39 @@ hi/index.m3u8
         best = best_per_channel([a, b, c])
         self.assertEqual(len(best), 2)
         self.assertIn(b, best)
+
+
+class SplitTest(unittest.TestCase):
+    def test_country_code(self):
+        self.assertEqual(country_code(Channel(name="A", url="u", tvg_id="NewsOne.us@SD")), "us")
+        self.assertEqual(country_code(Channel(name="A", url="u", tvg_id="BBC.uk")), "uk")
+        self.assertEqual(country_code(Channel(name="A", url="u", group="Italy")), "it")
+        self.assertEqual(country_code(Channel(name="A", url="u", group="News")), "unknown")
+
+    def test_categories(self):
+        self.assertEqual(categories(Channel(name="A", url="u", group="Animation;Kids")),
+                         ["animation", "kids"])
+        self.assertEqual(categories(Channel(name="A", url="u", group="VOD Italy")), ["vod"])
+        self.assertEqual(categories(Channel(name="A", url="u")), ["undefined"])
+
+    def test_write_split_outputs(self):
+        import tempfile
+        chans = [
+            Channel(name="US News", url="https://x/1.m3u8", tvg_id="A.us", group="News"),
+            Channel(name="US Sport", url="https://x/2.m3u8", tvg_id="B.us", group="Sports"),
+            Channel(name="UK News", url="https://x/3.m3u8", tvg_id="C.uk", group="News"),
+        ]
+        with tempfile.TemporaryDirectory() as td:
+            out = Path(td)
+            stats = write_split_outputs(out, chans, "")
+            self.assertEqual(stats, {"countries": 2, "categories": 2})
+            us = (out / "by-country" / "us.m3u").read_text()
+            self.assertIn('group-title="News"', us)
+            self.assertIn('group-title="Sports"', us)
+            news = (out / "by-category" / "news.m3u").read_text()
+            self.assertIn('group-title="US"', news)
+            self.assertIn('group-title="UK"', news)
+            self.assertTrue((out / "index.json").exists())
 
 
 if __name__ == "__main__":

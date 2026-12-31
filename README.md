@@ -13,6 +13,11 @@
   `https://raw.githubusercontent.com/<owner>/global-iptv-checker/main/output/best.m3u`
 - 完整版（所有测通的源，含备用线路）：
   `https://raw.githubusercontent.com/<owner>/global-iptv-checker/main/output/online.m3u`
+- 按国家/地区拆分：`output/by-country/<国家代码>.m3u`，文件内按分类分组。
+  例：美国 `.../output/by-country/us.m3u`、英国 `uk.m3u`、日本 `jp.m3u`、中国 `cn.m3u`
+- 按分类拆分：`output/by-category/<分类>.m3u`，文件内按国家分组。
+  例：新闻 `.../output/by-category/news.m3u`、体育 `sports.m3u`、电影 `movies.m3u`、纪录片 `documentary.m3u`
+- 拆分索引：`output/index.json`（每个国家/分类的频道数与路径）
 - 检测报告：`output/report.json`（汇总：总数、测通数、按状态/来源统计；逐条记录不入库，避免 git 历史膨胀）
 
 在 VesperTV / Kodi / IPTVnator 等播放器里添加 M3U 链接，设置每 12–24 小时自动更新。

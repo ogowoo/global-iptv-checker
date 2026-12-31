@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import shutil
 import ssl
 import sys
 import threading
@@ -245,14 +246,15 @@ def check_channel(ch: Channel, timeout: float, per_host: int) -> Channel:
 
 # ---------------------------------------------------------------- output
 
-def extinf(ch: Channel) -> str:
+def extinf(ch: Channel, group: str | None = None) -> str:
     attrs = []
     if ch.tvg_id:
         attrs.append(f'tvg-id="{ch.tvg_id}"')
     if ch.logo:
         attrs.append(f'tvg-logo="{ch.logo}"')
-    if ch.group:
-        attrs.append(f'group-title="{ch.group}"')
+    shown_group = ch.group if group is None else group
+    if shown_group:
+        attrs.append(f'group-title="{shown_group}"')
     lines = [f"#EXTINF:-1 {' '.join(attrs)},{ch.name}"]
     if ch.user_agent:
         lines.append(f"#EXTVLCOPT:http-user-agent={ch.user_agent}")
@@ -262,9 +264,10 @@ def extinf(ch: Channel) -> str:
     return "\n".join(lines)
 
 
-def write_m3u(path: Path, channels: list[Channel], epg_url: str = "") -> None:
+def write_m3u(path: Path, channels: list[Channel], epg_url: str = "",
+              group_of=None) -> None:
     header = f'#EXTM3U url-tvg="{epg_url}"' if epg_url else "#EXTM3U"
-    body = "\n".join(extinf(c) for c in channels)
+    body = "\n".join(extinf(c, group_of(c) if group_of else None) for c in channels)
     path.write_text(header + "\n" + body + "\n", encoding="utf-8")
 
 
@@ -275,6 +278,90 @@ def best_per_channel(channels: list[Channel]) -> list[Channel]:
         if old is None or (ch.score, ch.bandwidth) > (old.score, old.bandwidth):
             best[ch.key] = ch
     return sorted(best.values(), key=lambda c: (c.group.lower(), c.name.lower()))
+
+
+# ------------------------------------------------- country / category split
+
+# Some sources (Free-TV) put a country name in group-title instead of a
+# category and carry no tvg-id country suffix; map the ones seen in practice.
+GROUP_COUNTRY = {
+    "italy": "it", "vod italy": "it", "hungary": "hu", "india": "in",
+    "slovakia": "sk", "japan": "jp", "canada": "ca", "czech republic": "cz",
+    "russia": "ru", "somalia": "so",
+}
+
+
+def country_code(ch: Channel) -> str:
+    """ISO-ish country from the tvg-id suffix (e.g. NewsOne.us@SD -> us)."""
+    m = re.search(r"\.([A-Za-z]{2})(?:@|$)", ch.tvg_id)
+    if m:
+        return m.group(1).lower()
+    group = ch.group.strip().lower()
+    if group in GROUP_COUNTRY:
+        return GROUP_COUNTRY[group]
+    if "japan" in group:
+        return "jp"
+    return "unknown"
+
+
+def categories(ch: Channel) -> list[str]:
+    """Category slugs from group-title ('Animation;Kids' -> two slugs)."""
+    group = ch.group.strip()
+    if not group:
+        return ["undefined"]
+    if group.lower() in GROUP_COUNTRY:
+        return ["vod"] if group.lower().startswith("vod") else ["general"]
+    slugs = []
+    for part in group.split(";"):
+        slug = re.sub(r"[^a-z0-9]+", "-", part.strip().lower()).strip("-")
+        if slug and slug not in slugs:
+            slugs.append(slug)
+    return slugs or ["undefined"]
+
+
+def write_split_outputs(out: Path, best: list[Channel], epg_url: str) -> dict:
+    """by-country/<cc>.m3u grouped by category inside the playlist, plus
+    by-category/<slug>.m3u grouped by country. A channel with several
+    categories appears in each of its category files."""
+    by_country: dict[str, list[Channel]] = defaultdict(list)
+    by_category: dict[str, list[Channel]] = defaultdict(list)
+    for ch in best:
+        by_country[country_code(ch)].append(ch)
+        for slug in categories(ch):
+            by_category[slug].append(ch)
+
+    for name in ("by-country", "by-category"):
+        shutil.rmtree(out / name, ignore_errors=True)
+        (out / name).mkdir(parents=True)
+
+    country_index = []
+    for cc in sorted(by_country):
+        chans = sorted(by_country[cc],
+                       key=lambda c: (categories(c)[0], c.name.lower()))
+        write_m3u(out / "by-country" / f"{cc}.m3u", chans, epg_url,
+                  group_of=lambda c: categories(c)[0].replace("-", " ").title())
+        cat_counts = Counter(slug for c in chans for slug in categories(c))
+        country_index.append({
+            "code": cc, "count": len(chans),
+            "path": f"by-country/{cc}.m3u",
+            "categories": dict(sorted(cat_counts.items())),
+        })
+
+    category_index = []
+    for slug in sorted(by_category):
+        chans = sorted(by_category[slug],
+                       key=lambda c: (country_code(c), c.name.lower()))
+        write_m3u(out / "by-category" / f"{slug}.m3u", chans, epg_url,
+                  group_of=lambda c: country_code(c).upper())
+        category_index.append({
+            "slug": slug, "count": len(chans),
+            "path": f"by-category/{slug}.m3u",
+        })
+
+    index = {"countries": country_index, "categories": category_index}
+    (out / "index.json").write_text(
+        json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+    return {"countries": len(country_index), "categories": len(category_index)}
 
 
 def write_index(path: Path, summary: dict) -> None:
@@ -288,7 +375,10 @@ def write_index(path: Path, summary: dict) -> None:
 <table>{rows}</table>
 <ul><li><a href="best.m3u">best.m3u</a> (one stream per channel)</li>
 <li><a href="online.m3u">online.m3u</a> (all working streams)</li>
-<li><a href="report.json">report.json</a></li></ul>
+<li><a href="report.json">report.json</a></li>
+<li><a href="index.json">index.json</a> (country/category split index)</li></ul>
+<p>Split playlists: by-country/&lt;cc&gt;.m3u (grouped by category),
+by-category/&lt;slug&gt;.m3u (grouped by country).</p>
 </body></html>
 """, encoding="utf-8")
 
@@ -346,13 +436,12 @@ def main() -> int:
         "by_status": dict(by_status),
         "by_source_online": dict(Counter(c.source for c in online)),
     }
-    print(json.dumps(summary, ensure_ascii=False, indent=2))
-
     out = Path(args.output_dir)
     out.mkdir(parents=True, exist_ok=True)
     epg_url = config.get("epg_url", "")
     write_m3u(out / "online.m3u", online, epg_url)
     write_m3u(out / "best.m3u", best, epg_url)
+    summary.update(write_split_outputs(out, best, epg_url))
     # Summary only: per-channel latency/score change every run, so committing
     # all ~13k channel records twice a day bloats git history fast. The
     # working streams themselves are already in online.m3u / best.m3u.
@@ -360,6 +449,7 @@ def main() -> int:
     (out / "report.json").write_text(
         json.dumps(report, ensure_ascii=False), encoding="utf-8")
     write_index(out / "index.html", summary)
+    print(json.dumps(summary, ensure_ascii=False, indent=2))
     return 0
 
 
