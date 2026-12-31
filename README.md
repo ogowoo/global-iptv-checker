@@ -17,6 +17,10 @@
   例：美国 `.../output/by-country/us.m3u`、英国 `uk.m3u`、日本 `jp.m3u`、中国 `cn.m3u`
 - 按分类拆分：`output/by-category/<分类>.m3u`，文件内按国家分组。
   例：新闻 `.../output/by-category/news.m3u`、体育 `sports.m3u`、电影 `movies.m3u`、纪录片 `documentary.m3u`
+- 中国版：`output/china.m3u`。测通的中国频道 + `sources/china-official.m3u`
+  里人工整理的广电官方域名 HLS 流（央视+/CGTN、浙江/广东/江西/山东等卫视
+  与地方台），按央视/卫视/地方分组，带 fanmingming EPG。官方流多为大陆
+  地区限制，GitHub 机房测不通也保留，需在国内网络播放。
 - 拆分索引：`output/index.json`（每个国家/分类的频道数与路径）
 - 检测报告：`output/report.json`（汇总：总数、测通数、按状态/来源统计；逐条记录不入库，避免 git 历史膨胀）
 

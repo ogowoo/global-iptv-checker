@@ -38,6 +38,10 @@ class Channel:
     source: str = ""
     user_agent: str = ""
     referrer: str = ""
+    # Curated official streams that are geo-restricted to their home country:
+    # kept in their dedicated output even when this checker (running abroad)
+    # cannot verify them.
+    keep_unverified: bool = False
     # check results
     status: str = "pending"          # online | http_error | blocked | timeout | invalid | error
     http_status: int = 0
@@ -116,7 +120,11 @@ def dedupe(channels: list[Channel]) -> list[Channel]:
         old = by_url.get(ch.url)
         if old is None or (bool(ch.tvg_id), bool(ch.logo), bool(ch.group)) > \
                 (bool(old.tvg_id), bool(old.logo), bool(old.group)):
+            if old is not None:
+                ch.keep_unverified = ch.keep_unverified or old.keep_unverified
             by_url[ch.url] = ch
+        elif ch.keep_unverified:
+            old.keep_unverified = True
     return list(by_url.values())
 
 
@@ -304,9 +312,14 @@ def country_code(ch: Channel) -> str:
     return "unknown"
 
 
+GROUP_SLUG = {"央视": "general", "卫视": "general", "地方": "general"}
+
+
 def categories(ch: Channel) -> list[str]:
     """Category slugs from group-title ('Animation;Kids' -> two slugs)."""
     group = ch.group.strip()
+    if group in GROUP_SLUG:
+        return [GROUP_SLUG[group]]
     if not group:
         return ["undefined"]
     if group.lower() in GROUP_COUNTRY:
@@ -317,6 +330,23 @@ def categories(ch: Channel) -> list[str]:
         if slug and slug not in slugs:
             slugs.append(slug)
     return slugs or ["undefined"]
+
+
+def build_china(channels: list[Channel], best: list[Channel]) -> list[Channel]:
+    """China playlist: verified CN channels from the best list plus curated
+    official streams kept unverified (geo-restricted to mainland China, so
+    this checker running abroad cannot confirm them)."""
+    picked: dict[str, Channel] = {}
+    for ch in best:
+        if country_code(ch) == "cn":
+            picked[ch.url] = ch
+    for ch in channels:
+        if ch.keep_unverified and ch.url not in picked:
+            picked[ch.url] = ch
+    order = {"央视": 0, "卫视": 1, "地方": 2}
+    return sorted(picked.values(),
+                  key=lambda c: (order.get(c.group, 3), c.group.lower(),
+                                 c.name.lower()))
 
 
 def write_split_outputs(out: Path, best: list[Channel], epg_url: str) -> dict:
@@ -399,11 +429,19 @@ def main() -> int:
     config = json.loads(Path(args.config).read_text(encoding="utf-8"))
     all_channels: list[Channel] = []
     for src in config["sources"]:
-        print(f"fetching {src['name']}: {src['url']}", flush=True)
-        req = urllib.request.Request(src["url"], headers={"User-Agent": DEFAULT_UA})
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            text = resp.read().decode("utf-8", "ignore")
+        if src.get("file"):
+            print(f"reading {src['name']}: {src['file']}", flush=True)
+            text = Path(src["file"]).read_text(encoding="utf-8")
+        else:
+            print(f"fetching {src['name']}: {src['url']}", flush=True)
+            req = urllib.request.Request(src["url"],
+                                         headers={"User-Agent": DEFAULT_UA})
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                text = resp.read().decode("utf-8", "ignore")
         got = parse_m3u(text, src["name"])
+        if src.get("keep_unverified"):
+            for ch in got:
+                ch.keep_unverified = True
         print(f"  {len(got)} channels", flush=True)
         all_channels.extend(got)
 
@@ -441,6 +479,11 @@ def main() -> int:
     epg_url = config.get("epg_url", "")
     write_m3u(out / "online.m3u", online, epg_url)
     write_m3u(out / "best.m3u", best, epg_url)
+    china = build_china(channels, best)
+    write_m3u(out / "china.m3u", china, config.get("china_epg_url", ""))
+    summary["china"] = len(china)
+    summary["china_official_kept"] = sum(
+        1 for c in china if c.keep_unverified and c.status != "online")
     summary.update(write_split_outputs(out, best, epg_url))
     # Summary only: per-channel latency/score change every run, so committing
     # all ~13k channel records twice a day bloats git history fast. The

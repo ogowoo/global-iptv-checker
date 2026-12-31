@@ -3,8 +3,9 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
-from check_iptv import (Channel, best_per_channel, categories, country_code,
-                       dedupe, parse_hls, parse_m3u, write_split_outputs)
+from check_iptv import (Channel, best_per_channel, build_china, categories,
+                       country_code, dedupe, parse_hls, parse_m3u,
+                       write_split_outputs)
 
 SAMPLE = """#EXTM3U
 #EXTINF:-1 tvg-id="NewsOne.us" tvg-logo="http://x/logo.png" group-title="News",News One
@@ -87,6 +88,29 @@ class SplitTest(unittest.TestCase):
             self.assertIn('group-title="US"', news)
             self.assertIn('group-title="UK"', news)
             self.assertTrue((out / "index.json").exists())
+
+    def test_build_china_keeps_official_unverified(self):
+        verified_cn = Channel(name="CCTV-2", url="https://x/cctv2.m3u8",
+                              tvg_id="CCTV2.cn", group="Business",
+                              status="online")
+        verified_us = Channel(name="US News", url="https://x/us.m3u8",
+                              tvg_id="A.us", group="News", status="online")
+        official = Channel(name="浙江卫视", url="https://cztv.example/zj.m3u8",
+                           tvg_id="ZhejiangSatellite.cn", group="卫视",
+                           status="blocked", keep_unverified=True)
+        dead = Channel(name="Dead CN", url="https://x/dead.m3u8",
+                       tvg_id="Dead.cn", group="News", status="timeout")
+        china = build_china([verified_cn, verified_us, official, dead],
+                            [verified_cn, verified_us])
+        self.assertEqual([c.name for c in china], ["浙江卫视", "CCTV-2"])
+
+    def test_dedupe_preserves_keep_unverified(self):
+        rich = Channel(name="A", url="https://x/a.m3u8", tvg_id="A.cn",
+                       logo="l", group="News")
+        curated = Channel(name="A", url="https://x/a.m3u8", group="卫视",
+                          keep_unverified=True)
+        (only,) = dedupe([rich, curated])
+        self.assertTrue(only.keep_unverified)
 
 
 if __name__ == "__main__":

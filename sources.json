@@ -1,4 +1,5 @@
 {
+  "china_epg_url": "https://live.fanmingming.cn/e.xml",
   "epg_url": "",
   "sources": [
     {
@@ -8,6 +9,11 @@
     {
       "name": "Free-TV",
       "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+    },
+    {
+      "file": "sources/china-official.m3u",
+      "keep_unverified": true,
+      "name": "china-official"
     }
   ]
 }
